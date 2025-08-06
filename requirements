@@ -1,0 +1,9 @@
+ollama
+whisper
+sounddevice
+numpy
+wave
+pyttsx3
+pillow
+pytesseract
+opencv-python
